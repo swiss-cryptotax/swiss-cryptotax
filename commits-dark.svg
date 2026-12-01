@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="568" viewBox="0 0 880 568" role="img" aria-label="5,159 commits in the last 6 months">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="568" viewBox="0 0 880 568" role="img" aria-label="5,261 commits in the last 6 months">
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
     .kopf { font-size: 17px; font-weight: 600; fill: #E6E9F2; }
@@ -10,7 +10,7 @@
     .o3 { fill: #8A93B8; } .r3 { fill: #6c7390; } .l3 { fill: #4d5267; }
     .o4 { fill: #CFBDA2; } .r4 { fill: #a1937e; } .l4 { fill: #746a5b; }
   </style>
-  <text class="kopf" x="52" y="26">5,159 commits in the last 6 months</text>
+  <text class="kopf" x="52" y="26">5,261 commits in the last 6 months</text>
     <path class="o0" d="M213,104.21 234.39,114.9 213,125.6 191.61,114.9Z"><title>No commits on 31 May 2026</title></path>
     <path class="o0" d="M190,115.71 211.39,126.4 190,137.1 168.61,126.4Z"><title>No commits on 1 Jun 2026</title></path>
     <path class="o0" d="M236,115.71 257.39,126.4 236,137.1 214.61,126.4Z"><title>No commits on 7 Jun 2026</title></path>
@@ -117,7 +117,7 @@
     <path class="o0" d="M558,299.71 579.39,310.4 558,321.09 536.61,310.4Z"><title>No commits on 21 Sep 2026</title></path>
     <path class="l1" d="M582.61,300.05 604,310.74 604,321.09 582.61,310.4Z"/><path class="r1" d="M604,310.74 625.39,300.05 625.39,310.4 604,321.09Z"/><path class="o1" d="M604,289.35 625.39,300.05 604,310.74 582.61,300.05Z"><title>2 commits on 27 Sep 2026</title></path>
     <path class="o0" d="M351,311.21 372.39,321.9 351,332.6 329.61,321.9Z"><title>No commits on 29 Aug 2026</title></path>
-    <path class="l3" d="M375.61,290.85 397,301.54 397,332.6 375.61,321.9Z"/><path class="r3" d="M397,301.54 418.39,290.85 418.39,321.9 397,332.6Z"/><path class="o3" d="M397,280.15 418.39,290.85 397,301.54 375.61,290.85Z"><title>58 commits on 4 Sep 2026</title></path>
+    <path class="l2" d="M375.61,301.2 397,311.9 397,332.6 375.61,321.9Z"/><path class="r2" d="M397,311.9 418.39,301.2 418.39,321.9 397,332.6Z"/><path class="o2" d="M397,290.51 418.39,301.2 397,311.9 375.61,301.2Z"><title>58 commits on 4 Sep 2026</title></path>
     <path class="l4" d="M421.61,280.5 443,291.2 443,332.6 421.61,321.9Z"/><path class="r4" d="M443,291.2 464.39,280.5 464.39,321.9 443,332.6Z"/><path class="o4" d="M443,269.81 464.39,280.5 443,291.2 421.61,280.5Z"><title>103 commits on 10 Sep 2026</title></path>
     <path class="l2" d="M467.61,301.2 489,311.9 489,332.6 467.61,321.9Z"/><path class="r2" d="M489,311.9 510.39,301.2 510.39,321.9 489,332.6Z"/><path class="o2" d="M489,290.51 510.39,301.2 489,311.9 467.61,301.2Z"><title>35 commits on 16 Sep 2026</title></path>
     <path class="o0" d="M535,311.21 556.39,321.9 535,332.6 513.61,321.9Z"><title>No commits on 22 Sep 2026</title></path>
@@ -140,8 +140,8 @@
     <path class="o0" d="M420,345.71 441.39,356.4 420,367.1 398.61,356.4Z"><title>No commits on 19 Sep 2026</title></path>
     <path class="l4" d="M444.61,315 466,325.7 466,367.1 444.61,356.4Z"/><path class="r4" d="M466,325.7 487.39,315 487.39,356.4 466,367.1Z"/><path class="o4" d="M466,304.31 487.39,315 466,325.7 444.61,315Z"><title>318 commits on 25 Sep 2026</title></path>
     <path class="l3" d="M490.61,325.35 512,336.04 512,367.1 490.61,356.4Z"/><path class="r3" d="M512,336.04 533.39,325.35 533.39,356.4 512,367.1Z"/><path class="o3" d="M512,314.65 533.39,325.35 512,336.04 490.61,325.35Z"><title>67 commits on 1 Oct 2026</title></path>
-    <path class="l2" d="M536.61,335.7 558,346.4 558,367.1 536.61,356.4Z"/><path class="r2" d="M558,346.4 579.39,335.7 579.39,356.4 558,367.1Z"/><path class="o2" d="M558,325.01 579.39,335.7 558,346.4 536.61,335.7Z"><title>34 commits on 7 Oct 2026</title></path>
-    <path class="l3" d="M582.61,325.35 604,336.04 604,367.1 582.61,356.4Z"/><path class="r3" d="M604,336.04 625.39,325.35 625.39,356.4 604,367.1Z"/><path class="o3" d="M604,314.65 625.39,325.35 604,336.04 582.61,325.35Z"><title>102 commits on 13 Oct 2026</title></path>
+    <path class="l1" d="M536.61,346.05 558,356.74 558,367.1 536.61,356.4Z"/><path class="r1" d="M558,356.74 579.39,346.05 579.39,356.4 558,367.1Z"/><path class="o1" d="M558,335.35 579.39,346.05 558,356.74 536.61,346.05Z"><title>34 commits on 7 Oct 2026</title></path>
+    <path class="l4" d="M582.61,315 604,325.7 604,367.1 582.61,356.4Z"/><path class="r4" d="M604,325.7 625.39,315 625.39,356.4 604,367.1Z"/><path class="o4" d="M604,304.31 625.39,315 604,325.7 582.61,315Z"><title>102 commits on 13 Oct 2026</title></path>
     <path class="o0" d="M650,345.71 671.39,356.4 650,367.1 628.61,356.4Z"><title>No commits on 19 Oct 2026</title></path>
     <path class="o0" d="M696,345.71 717.39,356.4 696,367.1 674.61,356.4Z"><title>No commits on 25 Oct 2026</title></path>
     <path class="l1" d="M421.61,357.55 443,368.24 443,378.6 421.61,367.9Z"/><path class="r1" d="M443,368.24 464.39,357.55 464.39,367.9 443,378.6Z"/><path class="o1" d="M443,346.85 464.39,357.55 443,368.24 421.61,357.55Z"><title>20 commits on 26 Sep 2026</title></path>
@@ -177,19 +177,19 @@
     <path class="o0" d="M627,403.21 648.39,413.9 627,424.6 605.61,413.9Z"><title>No commits on 5 Nov 2026</title></path>
     <path class="l4" d="M651.61,372.5 673,383.2 673,424.6 651.61,413.9Z"/><path class="r4" d="M673,383.2 694.39,372.5 694.39,413.9 673,424.6Z"/><path class="o4" d="M673,361.81 694.39,372.5 673,383.2 651.61,372.5Z"><title>107 commits on 11 Nov 2026</title></path>
     <path class="l1" d="M697.61,403.55 719,414.24 719,424.6 697.61,413.9Z"/><path class="r1" d="M719,414.24 740.39,403.55 740.39,413.9 719,424.6Z"/><path class="o1" d="M719,392.85 740.39,403.55 719,414.24 697.61,403.55Z"><title>11 commits on 17 Nov 2026</title></path>
-    <path class="l1" d="M743.61,403.55 765,414.24 765,424.6 743.61,413.9Z"/><path class="r1" d="M765,414.24 786.39,403.55 786.39,413.9 765,424.6Z"/><path class="o1" d="M765,392.85 786.39,403.55 765,414.24 743.61,403.55Z"><title>31 commits on 23 Nov 2026</title></path>
+    <path class="l1" d="M743.61,403.55 765,414.24 765,424.6 743.61,413.9Z"/><path class="r1" d="M765,414.24 786.39,403.55 786.39,413.9 765,424.6Z"/><path class="o1" d="M765,392.85 786.39,403.55 765,414.24 743.61,403.55Z"><title>34 commits on 23 Nov 2026</title></path>
     <path class="l2" d="M789.61,393.2 811,403.9 811,424.6 789.61,413.9Z"/><path class="r2" d="M811,403.9 832.39,393.2 832.39,413.9 811,424.6Z"/><path class="o2" d="M811,382.51 832.39,393.2 811,403.9 789.61,393.2Z"><title>39 commits on 29 Nov 2026</title></path>
     <path class="o0" d="M558,414.71 579.39,425.4 558,436.1 536.61,425.4Z"><title>No commits on 31 Oct 2026</title></path>
     <path class="l4" d="M582.61,384 604,394.7 604,436.1 582.61,425.4Z"/><path class="r4" d="M604,394.7 625.39,384 625.39,425.4 604,436.1Z"/><path class="o4" d="M604,373.31 625.39,384 604,394.7 582.61,384Z"><title>161 commits on 6 Nov 2026</title></path>
     <path class="l3" d="M628.61,394.35 650,405.04 650,436.1 628.61,425.4Z"/><path class="r3" d="M650,405.04 671.39,394.35 671.39,425.4 650,436.1Z"/><path class="o3" d="M650,383.66 671.39,394.35 650,405.04 628.61,394.35Z"><title>93 commits on 12 Nov 2026</title></path>
     <path class="l1" d="M674.61,415.05 696,425.74 696,436.1 674.61,425.4Z"/><path class="r1" d="M696,425.74 717.39,415.05 717.39,425.4 696,436.1Z"/><path class="o1" d="M696,404.35 717.39,415.05 696,425.74 674.61,415.05Z"><title>10 commits on 18 Nov 2026</title></path>
-    <path class="l3" d="M720.61,394.35 742,405.04 742,436.1 720.61,425.4Z"/><path class="r3" d="M742,405.04 763.39,394.35 763.39,425.4 742,436.1Z"/><path class="o3" d="M742,383.66 763.39,394.35 742,405.04 720.61,394.35Z"><title>85 commits on 24 Nov 2026</title></path>
-    <path class="l2" d="M766.61,404.7 788,415.4 788,436.1 766.61,425.4Z"/><path class="r2" d="M788,415.4 809.39,404.7 809.39,425.4 788,436.1Z"/><path class="o2" d="M788,394.01 809.39,404.7 788,415.4 766.61,404.7Z"><title>35 commits on 30 Nov 2026</title></path>
+    <path class="l3" d="M720.61,394.35 742,405.04 742,436.1 720.61,425.4Z"/><path class="r3" d="M742,405.04 763.39,394.35 763.39,425.4 742,436.1Z"/><path class="o3" d="M742,383.66 763.39,394.35 742,405.04 720.61,394.35Z"><title>88 commits on 24 Nov 2026</title></path>
+    <path class="l3" d="M766.61,394.35 788,405.04 788,436.1 766.61,425.4Z"/><path class="r3" d="M788,405.04 809.39,394.35 809.39,425.4 788,436.1Z"/><path class="o3" d="M788,383.66 809.39,394.35 788,405.04 766.61,394.35Z"><title>62 commits on 30 Nov 2026</title></path>
     <path class="o0" d="M581,426.21 602.39,436.9 581,447.6 559.61,436.9Z"><title>No commits on 7 Nov 2026</title></path>
     <path class="l3" d="M605.61,405.85 627,416.54 627,447.6 605.61,436.9Z"/><path class="r3" d="M627,416.54 648.39,405.85 648.39,436.9 627,447.6Z"/><path class="o3" d="M627,395.16 648.39,405.85 627,416.54 605.61,405.85Z"><title>74 commits on 13 Nov 2026</title></path>
     <path class="l3" d="M651.61,405.85 673,416.54 673,447.6 651.61,436.9Z"/><path class="r3" d="M673,416.54 694.39,405.85 694.39,436.9 673,447.6Z"/><path class="o3" d="M673,395.16 694.39,405.85 673,416.54 651.61,405.85Z"><title>64 commits on 19 Nov 2026</title></path>
     <path class="l2" d="M697.61,416.2 719,426.9 719,447.6 697.61,436.9Z"/><path class="r2" d="M719,426.9 740.39,416.2 740.39,436.9 719,447.6Z"/><path class="o2" d="M719,405.51 740.39,416.2 719,426.9 697.61,416.2Z"><title>43 commits on 25 Nov 2026</title></path>
-    <path class="o0" d="M765,426.21 786.39,436.9 765,447.6 743.61,436.9Z"><title>No commits on 1 Dec 2026</title></path>
+    <path class="l3" d="M743.61,405.85 765,416.54 765,447.6 743.61,436.9Z"/><path class="r3" d="M765,416.54 786.39,405.85 786.39,436.9 765,447.6Z"/><path class="o3" d="M765,395.16 786.39,405.85 765,416.54 743.61,405.85Z"><title>69 commits on 1 Dec 2026</title></path>
     <path class="o0" d="M604,437.71 625.39,448.4 604,459.1 582.61,448.4Z"><title>No commits on 14 Nov 2026</title></path>
     <path class="l1" d="M628.61,438.05 650,448.74 650,459.1 628.61,448.4Z"/><path class="r1" d="M650,448.74 671.39,438.05 671.39,448.4 650,459.1Z"/><path class="o1" d="M650,427.35 671.39,438.05 650,448.74 628.61,438.05Z"><title>16 commits on 20 Nov 2026</title></path>
     <path class="l2" d="M674.61,427.7 696,438.4 696,459.1 674.61,448.4Z"/><path class="r2" d="M696,438.4 717.39,427.7 717.39,448.4 696,459.1Z"/><path class="o2" d="M696,417.01 717.39,427.7 696,438.4 674.61,427.7Z"><title>52 commits on 26 Nov 2026</title></path>
@@ -210,5 +210,5 @@
     <path class="l3" d="M745.4,504.5 756.4,510 756.4,529.5 745.4,524Z"/><path class="r3" d="M756.4,510 767.4,504.5 767.4,524 756.4,529.5Z"/><path class="o3" d="M756.4,499 767.4,504.5 756.4,510 745.4,504.5Z"/>
     <path class="l4" d="M774,498 785,503.5 785,529.5 774,524Z"/><path class="r4" d="M785,503.5 796,498 796,524 785,529.5Z"/><path class="o4" d="M785,492.5 796,498 785,503.5 774,498Z"/>
   <text class="klein" x="804" y="528">More</text>
-  <text class="fuss" x="52" y="554">31 May 2026 – 1 Dec 2026  ·  53 active days  ·  longest streak 8  ·  current streak 8</text>
+  <text class="fuss" x="52" y="554">31 May 2026 – 1 Dec 2026  ·  54 active days  ·  longest streak 9  ·  current streak 9</text>
 </svg>
